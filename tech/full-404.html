@@ -1,0 +1,73 @@
+<section class="tp"> <div class="tp__in">
+<p class="tp__eyebrow">Ошибка 404</p>
+<h1 class="tp__h1">Такой страницы нет</h1>
+<p class="tp__lede">Возможно, в адресе опечатка или ссылка устарела. Вот всё, что у нас есть:</p>
+<ul class="tp__ul">
+<li class="tp__li"><a href="/">Все аудиогиды</a> — четыре города, в каждом шесть историй</li>
+<li class="tp__li"><a href="/petersburg">Петербург</a> — «Мода, бизнес и бомбы»</li>
+<li class="tp__li"><a href="/moscow">Москва</a> — «Очень странные дома»</li>
+<li class="tp__li"><a href="/istanbul">Стамбул</a> — «Византия не то, чем кажется»</li>
+<li class="tp__li"><a href="/berlin">Берлин</a> — «Повседневность Стены»</li>
+</ul>
+<div class="tp__row">
+<a class="tp__btn" href="/">На главную</a>
+<a class="tp__btn tp__btn_ghost" href="https://t.me/libolibosupport" target="_blank" rel="noopener">Написать в поддержку</a>
+</div>
+<p class="tp__note tp__tail">Если вы попали сюда по ссылке с нашего сайта — расскажите об этом в поддержке, мы починим.</p>
+</div> </section>
+<style>
+.tp{font-family:var(--t-text-font,Arial),Arial,sans-serif;color:#121110;background:#fff}
+.tp,.tp *{box-sizing:border-box}
+.tp__in{max-width:820px;margin:0 auto;padding:0 60px}
+.tp__eyebrow{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#37608b;margin:64px 0 14px}
+.tp__h1{font-family:var(--t-headline-font,Georgia),Georgia,serif;font-weight:600;font-size:48px;line-height:1.06;letter-spacing:-0.02em;margin:0;max-width:18ch;text-wrap:balance}
+.tp__lede{font-size:19px;line-height:1.5;color:#2a2724;margin:18px 0 0;max-width:56ch}
+.tp__p{font-size:17px;line-height:1.55;color:#2a2724;margin:14px 0 0;max-width:62ch}
+.tp__p a,.tp__lede a,.tp__note a,.tp__li a{color:#37608b}
+.tp__rule{border:0;border-top:2px solid #8fb0d3;margin:36px 0 0}
+.tp__h2{font-family:var(--t-headline-font,Georgia),Georgia,serif;font-weight:600;font-size:26px;line-height:1.2;letter-spacing:-0.01em;margin:38px 0 0}
+.tp__steps{list-style:none;counter-reset:s;margin:22px 0 0;padding:0;display:grid;gap:18px}
+.tp__steps li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:4px 14px;align-items:start}
+.tp__steps li:before{content:counter(s);grid-row:1/3;font-family:var(--t-headline-font,Georgia),Georgia,serif;font-weight:700;font-size:20px;color:#37608b;width:34px;height:34px;border:2px solid #8fb0d3;border-radius:50%;display:flex;align-items:center;justify-content:center;line-height:1}
+.tp__steps b{grid-column:2;font-size:17px;line-height:1.3}
+.tp__steps span{grid-column:2;font-size:15px;line-height:1.5;color:#67615d}
+.tp__ul{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px}
+.tp__li{font-size:16px;line-height:1.5;color:#2a2724;padding-left:22px;position:relative}
+.tp__li:before{content:"";position:absolute;left:0;top:9px;width:9px;height:9px;background:#8fb0d3;border-radius:50%}
+.tp__row{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 0}
+.tp__btn{display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:16px;line-height:1;padding:17px 28px;border-radius:6px;text-decoration:none;border:2px solid #37608b}
+.tp a.tp__btn{background:#37608b;color:#fff}
+.tp a.tp__btn_ghost{background:transparent;color:#121110;border-color:#8fb0d3}
+.tp__note{font-size:15px;line-height:1.55;color:#67615d;margin:18px 0 0;max-width:60ch}
+.tp__box{background:#e5edf5;border-radius:10px;padding:26px 28px;margin:30px 0 0}
+.tp__box .tp__h2{margin-top:0}
+.tp__dl{margin:20px 0 0;display:grid;grid-template-columns:max-content 1fr;gap:10px 28px;font-size:16px;line-height:1.45}
+.tp__dl dt{color:#67615d}
+.tp__dl dd{margin:0;color:#121110}
+.tp__tail{margin:0 0 72px}
+.tp__doc{font-size:16px;line-height:1.6;color:#2a2724;max-width:72ch}
+.tp__doc h3{font-family:var(--t-headline-font,Georgia),Georgia,serif;font-weight:600;font-size:21px;line-height:1.25;margin:34px 0 0}
+.tp__doc p{margin:12px 0 0}
+.tp__doc ul{margin:12px 0 0;padding-left:20px}
+.tp__doc li{margin:6px 0 0}
+.tp__doc a{color:#37608b}
+.tp__back{display:inline-block;font-size:14px;color:#37608b;text-decoration:none;border-bottom:1px solid #8fb0d3;margin:56px 0 0}
+@media screen and (max-width:960px){.tp__in{padding:0 40px}.tp__h1{font-size:40px}}
+@media screen and (max-width:640px){.tp__in{padding:0 24px}.tp__eyebrow{margin-top:44px}.tp__h1{font-size:32px;max-width:none}.tp__lede{font-size:17px}.tp__btn{width:100%}.tp__dl{grid-template-columns:1fr;gap:4px}.tp__dl dd{margin-bottom:10px}}
+@media screen and (max-width:360px){.tp__in{padding:0 20px}}
+</style>
+<footer class="llf"> <div class="llf__in"> <div class="llf__top"> <p class="llf__logo">либо<i></i>либо</p> <p class="llf__about">Студия подкастов. Делаем аудиогиды по городам.</p> </div> <div class="llf__bottom"> <p class="llf__links"><a href="/">Все гиды</a> · <a href="/oferta">Оферта</a> · <a href="/privacy">Политика обработки данных</a> · <a href="/contacts">Контакты и реквизиты</a> · <a href="https://t.me/libolibosupport" target="_blank" rel="noopener">Поддержка в телеграме</a></p> <p class="llf__copy">© 2026 Либо/Либо</p> </div> </div> </footer>
+<style>
+.llf{margin:0;background:#121110;color:#f5f2f0;font-family:var(--t-text-font,Arial),Arial,sans-serif}
+.llf,.llf *{box-sizing:border-box}
+.llf__in{max-width:1200px;margin:0 auto;padding:40px 60px}
+.llf__top{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:baseline}
+.llf__logo{font-family:var(--t-headline-font,Georgia),Georgia,serif;font-weight:700;font-size:22px;margin:0;display:flex;align-items:center;gap:7px}
+.llf__logo i{width:0;height:0;border-left:11px solid #e4231b;border-top:7px solid transparent;border-bottom:7px solid transparent;display:inline-block}
+.llf__about{font-size:14px;line-height:1.5;color:#a19a96;margin:0;max-width:44ch}
+.llf__bottom{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between;margin-top:28px;padding-top:18px;border-top:1px solid #2e2b29}
+.llf__links,.llf__copy{font-size:13px;color:#a19a96;margin:0}
+.llf__links a{color:#d8dde2;text-decoration:none;border-bottom:1px solid #4a4542}
+@media screen and (max-width:960px){.llf__in{padding:36px 40px}}
+@media screen and (max-width:480px){.llf__in{padding:30px 24px}.llf__logo{font-size:19px}}
+</style>
