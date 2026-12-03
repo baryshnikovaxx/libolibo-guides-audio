@@ -43,7 +43,8 @@
 
 .g__inv{padding:58px 60px 56px;color:#121110}
 .g__inv::before{content:"";position:absolute;left:calc(50% - 50vw);width:100vw;top:0;bottom:0;background:#8aacce;z-index:0}
-.g__inv>*{position:relative;z-index:1}
+.g__inv>*:not(.g__dec){position:relative;z-index:1}
+.g__inv .g__dec{z-index:1}
 .g__inv .g__h2{margin-top:0;padding-top:0}
 .g__inv .g__h2::before{display:none}
 .g__inv .g__accent{margin-top:0;padding-top:0}
